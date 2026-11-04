@@ -1,0 +1,2 @@
+/opt/homebrew/bin/arm-none-eabi-ar qc libunity.a CMakeFiles/unity.dir/lib/unity/src/unity.c.obj
+/opt/homebrew/bin/arm-none-eabi-ranlib libunity.a
