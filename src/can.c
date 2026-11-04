@@ -15,7 +15,7 @@ QueueHandle_t messageBuffer;
 // Send a pointer from callback config, which is in the canbus setup
 static void can2040_cb(struct can2040 *cd, uint32_t notify, struct can2040_msg *msg)
 {
-    
+    xQueueSendToBack();
 }
 
 static void PIOx_IRQHandler(void)
@@ -46,8 +46,11 @@ void canbus_setup(void)
 void main_task(__unused void *params){
     struct can2040_msg message;
     xQueueReceive(
-        messageBuffer
-    )
+        messageBuffer,
+        message,// void *pvBuffer, where we want it to go
+        portMax_Delay
+    );
+    printf("Message has been recieved\n");
 }
 
 int main(){
@@ -60,6 +63,7 @@ int main(){
 
     xTaskCreate(main_task, "main_task",
                 MAIN_TASK_STACK_SIZE, NULL, MAIN_TASK_PRIORITY, &task);
-    
+
+    vTaskStartScheduler();
     return 0;
 }
