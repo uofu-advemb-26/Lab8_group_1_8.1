@@ -3,11 +3,19 @@
 #include <stdio.h>
 #include <pico/stdlib.h>
 
-static struct can2040 cbus;
 
+#define MAIN_TASK_PRIORITY      ( tskIDLE_PRIORITY + 1UL )
+#define BLINK_TASK_PRIORITY     ( tskIDLE_PRIORITY + 2UL )
+#define MAIN_TASK_STACK_SIZE configMINIMAL_STACK_SIZE
+#define BLINK_TASK_STACK_SIZE configMINIMAL_STACK_SIZE
+// 2562 not 2561, figure 1-2 3.3 mcu, can is on 5
+static struct can2040 cbus;
+QueueHandle_t messageBuffer;
+
+// Send a pointer from callback config, which is in the canbus setup
 static void can2040_cb(struct can2040 *cd, uint32_t notify, struct can2040_msg *msg)
 {
-    // Put your code here....
+    
 }
 
 static void PIOx_IRQHandler(void)
@@ -32,4 +40,26 @@ void canbus_setup(void)
 
     // Start canbus
     can2040_start(&cbus, sys_clock, bitrate, gpio_rx, gpio_tx);
+}
+
+// 
+void main_task(__unused void *params){
+    struct can2040_msg message;
+    xQueueReceive(
+        messageBuffer
+    )
+}
+
+int main(){
+    // Set up message length
+    int messageLength = 100;
+    int itemSize = sizeof(struct can2040_msg);
+    messageBuffer =  xQueueCreate(messageLength, uxItemSize);
+
+    canbus_setup();
+
+    xTaskCreate(main_task, "main_task",
+                MAIN_TASK_STACK_SIZE, NULL, MAIN_TASK_PRIORITY, &task);
+    
+    return 0;
 }
