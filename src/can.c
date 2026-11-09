@@ -50,18 +50,23 @@ void canbus_setup(void)
     can2040_start(&cbus, sys_clock, bitrate, gpio_rx, gpio_tx);
 }
 
-// 
-void main_task(__unused void *params){
-    struct can2040_msg message;
-    xQueueReceive(
-        messageBuffer,
-        &message,// void *pvBuffer, where we want it to go
-        portMax_Delay
-    );
-    printf("Message has been recieved\n");
+//  No loop in main_task. The task prints once and then exits. Wrap it in while (true)
+void main_task(__unused void *params)
+{
+    while(True)
+    {
+        struct can2040_msg message;
+        xQueueReceive(
+            messageBuffer,
+            &message,// void *pvBuffer, where we want it to go
+            portMAX_DELAY
+        );
+        printf("Message has been recieved\n");
+    }
 }
 
-int main(){
+int main()
+{
     // Set up message length
     stdio_init_all();
     int messageLength = 100;
