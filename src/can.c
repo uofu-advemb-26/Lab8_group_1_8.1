@@ -15,7 +15,14 @@ QueueHandle_t messageBuffer;
 // Send a pointer from callback config, which is in the canbus setup
 static void can2040_cb(struct can2040 *cd, uint32_t notify, struct can2040_msg *msg)
 {
-    xQueueSendToBack();
+    xQueueSendToBack(messageBuffer, message, ( TickType_t ) 100 );
+// BaseType_t xQueueSendToBack
+// (
+//  QueueHandle_t xQueue,
+//  const void * pvItemToQueue,
+//  TickType_t xTicksToWait
+// );
+
 }
 
 static void PIOx_IRQHandler(void)
@@ -55,12 +62,13 @@ void main_task(__unused void *params){
 
 int main(){
     // Set up message length
+    stdio_init_all();
     int messageLength = 100;
     int itemSize = sizeof(struct can2040_msg);
-    messageBuffer =  xQueueCreate(messageLength, uxItemSize);
-
     canbus_setup();
+    messageBuffer =  xQueueCreate(messageLength, itemSize);
 
+    TaskHandle_t task;
     xTaskCreate(main_task, "main_task",
                 MAIN_TASK_STACK_SIZE, NULL, MAIN_TASK_PRIORITY, &task);
 
