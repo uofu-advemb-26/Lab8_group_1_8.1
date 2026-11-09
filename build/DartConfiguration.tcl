@@ -4,8 +4,8 @@
 
 
 # Configuration directories and files
-SourceDirectory: /Users/slcderek/5785 Lab5
-BuildDirectory: /Users/slcderek/5785 Lab5/build
+SourceDirectory: /Users/slcderek/5785 Lab8
+BuildDirectory: /Users/slcderek/5785 Lab8/build
 
 # Where to place the cost data store
 CostDataFile: 
@@ -27,7 +27,7 @@ SubmitInactivityTimeout:
 NightlyStartTime: 00:00:00 EDT
 
 # Commands for the build/test/submit cycle
-ConfigureCommand: "/opt/homebrew/bin/cmake" "/Users/slcderek/5785 Lab5"
+ConfigureCommand: "/opt/homebrew/bin/cmake" "/Users/slcderek/5785 Lab8"
 MakeCommand: /opt/homebrew/bin/cmake --build . --config "${CTEST_CONFIGURATION_TYPE}"
 DefaultCTestConfigurationType: Release
 

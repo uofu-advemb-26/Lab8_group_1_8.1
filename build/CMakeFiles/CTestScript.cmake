@@ -5,8 +5,8 @@
 cmake_minimum_required(VERSION 4.4.4)
 
 # CTest Start Step
-set(CTEST_SOURCE_DIRECTORY "/Users/slcderek/5785 Lab5")
-set(CTEST_BINARY_DIRECTORY "/Users/slcderek/5785 Lab5/build")
+set(CTEST_SOURCE_DIRECTORY "/Users/slcderek/5785 Lab8")
+set(CTEST_BINARY_DIRECTORY "/Users/slcderek/5785 Lab8/build")
 
 # CTest Update Step
 set(CTEST_UPDATE_COMMAND "/opt/homebrew/bin/git")

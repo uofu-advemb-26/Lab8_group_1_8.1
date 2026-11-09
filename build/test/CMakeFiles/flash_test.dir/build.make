@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab5"
+CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab8"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab5/build"
+CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab8/build"
 
 # Utility rule file for flash_test.
 
@@ -67,7 +67,7 @@ include test/CMakeFiles/flash_test.dir/compiler_depend.make
 include test/CMakeFiles/flash_test.dir/progress.make
 
 test/CMakeFiles/flash_test: test/mytest.elf
-	cd "/Users/slcderek/5785 Lab5/build/test" && /opt/homebrew/bin/picotool load -f /Users/slcderek/5785\ Lab5/build/test/mytest.elf
+	cd "/Users/slcderek/5785 Lab8/build/test" && /opt/homebrew/bin/picotool load -f /Users/slcderek/5785\ Lab8/build/test/mytest.elf
 
 test/CMakeFiles/flash_test.dir/codegen:
 .PHONY : test/CMakeFiles/flash_test.dir/codegen
@@ -81,10 +81,10 @@ test/CMakeFiles/flash_test.dir/build: flash_test
 .PHONY : test/CMakeFiles/flash_test.dir/build
 
 test/CMakeFiles/flash_test.dir/clean:
-	cd "/Users/slcderek/5785 Lab5/build/test" && $(CMAKE_COMMAND) -P CMakeFiles/flash_test.dir/cmake_clean.cmake
+	cd "/Users/slcderek/5785 Lab8/build/test" && $(CMAKE_COMMAND) -P CMakeFiles/flash_test.dir/cmake_clean.cmake
 .PHONY : test/CMakeFiles/flash_test.dir/clean
 
 test/CMakeFiles/flash_test.dir/depend:
-	cd "/Users/slcderek/5785 Lab5/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/slcderek/5785 Lab5" "/Users/slcderek/5785 Lab5/test" "/Users/slcderek/5785 Lab5/build" "/Users/slcderek/5785 Lab5/build/test" "/Users/slcderek/5785 Lab5/build/test/CMakeFiles/flash_test.dir/DependInfo.cmake" "--color=$(COLOR)" flash_test
+	cd "/Users/slcderek/5785 Lab8/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/slcderek/5785 Lab8" "/Users/slcderek/5785 Lab8/test" "/Users/slcderek/5785 Lab8/build" "/Users/slcderek/5785 Lab8/build/test" "/Users/slcderek/5785 Lab8/build/test/CMakeFiles/flash_test.dir/DependInfo.cmake" "--color=$(COLOR)" flash_test
 .PHONY : test/CMakeFiles/flash_test.dir/depend
 

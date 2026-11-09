@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab5"
+CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab8"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab5/build"
+CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab8/build"
 
 # Utility rule file for openocd_test.
 
@@ -67,7 +67,7 @@ include test/CMakeFiles/openocd_test.dir/compiler_depend.make
 include test/CMakeFiles/openocd_test.dir/progress.make
 
 test/CMakeFiles/openocd_test: test/mytest.elf
-	cd "/Users/slcderek/5785 Lab5/build/test" && /opt/homebrew/bin/openocd -s -f interface/cmsis-dap.cfg -f target/rp2040.cfg -c 'adapter speed 5000' -c 'program /Users/slcderek/5785\ Lab5/build/test/mytest.elf verify reset exit'
+	cd "/Users/slcderek/5785 Lab8/build/test" && /opt/homebrew/bin/openocd -s -f interface/cmsis-dap.cfg -f target/rp2040.cfg -c 'adapter speed 5000' -c 'program /Users/slcderek/5785\ Lab8/build/test/mytest.elf verify reset exit'
 
 test/CMakeFiles/openocd_test.dir/codegen:
 .PHONY : test/CMakeFiles/openocd_test.dir/codegen
@@ -81,10 +81,10 @@ test/CMakeFiles/openocd_test.dir/build: openocd_test
 .PHONY : test/CMakeFiles/openocd_test.dir/build
 
 test/CMakeFiles/openocd_test.dir/clean:
-	cd "/Users/slcderek/5785 Lab5/build/test" && $(CMAKE_COMMAND) -P CMakeFiles/openocd_test.dir/cmake_clean.cmake
+	cd "/Users/slcderek/5785 Lab8/build/test" && $(CMAKE_COMMAND) -P CMakeFiles/openocd_test.dir/cmake_clean.cmake
 .PHONY : test/CMakeFiles/openocd_test.dir/clean
 
 test/CMakeFiles/openocd_test.dir/depend:
-	cd "/Users/slcderek/5785 Lab5/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/slcderek/5785 Lab5" "/Users/slcderek/5785 Lab5/test" "/Users/slcderek/5785 Lab5/build" "/Users/slcderek/5785 Lab5/build/test" "/Users/slcderek/5785 Lab5/build/test/CMakeFiles/openocd_test.dir/DependInfo.cmake" "--color=$(COLOR)" openocd_test
+	cd "/Users/slcderek/5785 Lab8/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/slcderek/5785 Lab8" "/Users/slcderek/5785 Lab8/test" "/Users/slcderek/5785 Lab8/build" "/Users/slcderek/5785 Lab8/build/test" "/Users/slcderek/5785 Lab8/build/test/CMakeFiles/openocd_test.dir/DependInfo.cmake" "--color=$(COLOR)" openocd_test
 .PHONY : test/CMakeFiles/openocd_test.dir/depend
 

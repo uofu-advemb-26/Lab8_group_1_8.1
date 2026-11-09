@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab5"
+CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab8"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab5/build"
+CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab8/build"
 
 # Utility rule file for ExperimentalTest.
 
@@ -85,6 +85,6 @@ CMakeFiles/ExperimentalTest.dir/clean:
 .PHONY : CMakeFiles/ExperimentalTest.dir/clean
 
 CMakeFiles/ExperimentalTest.dir/depend:
-	cd "/Users/slcderek/5785 Lab5/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/slcderek/5785 Lab5" "/Users/slcderek/5785 Lab5" "/Users/slcderek/5785 Lab5/build" "/Users/slcderek/5785 Lab5/build" "/Users/slcderek/5785 Lab5/build/CMakeFiles/ExperimentalTest.dir/DependInfo.cmake" "--color=$(COLOR)" ExperimentalTest
+	cd "/Users/slcderek/5785 Lab8/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/slcderek/5785 Lab8" "/Users/slcderek/5785 Lab8" "/Users/slcderek/5785 Lab8/build" "/Users/slcderek/5785 Lab8/build" "/Users/slcderek/5785 Lab8/build/CMakeFiles/ExperimentalTest.dir/DependInfo.cmake" "--color=$(COLOR)" ExperimentalTest
 .PHONY : CMakeFiles/ExperimentalTest.dir/depend
 

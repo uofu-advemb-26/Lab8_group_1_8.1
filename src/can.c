@@ -4,6 +4,7 @@
 #include <pico/stdlib.h>
 #include "FreeRTOS.h"
 #include "task.h"
+#include "queue.h"
 
 #define MAIN_TASK_PRIORITY      ( tskIDLE_PRIORITY + 1UL )
 #define BLINK_TASK_PRIORITY     ( tskIDLE_PRIORITY + 2UL )
@@ -11,19 +12,27 @@
 #define BLINK_TASK_STACK_SIZE configMINIMAL_STACK_SIZE
 // 2562 not 2561, figure 1-2 3.3 mcu, can is on 5
 static struct can2040 cbus;
+
 QueueHandle_t messageBuffer;
 
 // Send a pointer from callback config, which is in the canbus setup
 static void can2040_cb(struct can2040 *cd, uint32_t notify, struct can2040_msg *msg)
 {
-    xQueueSendToBack(messageBuffer, msg, ( TickType_t ) 100 );
-// BaseType_t xQueueSendToBack
-// (
-//  QueueHandle_t xQueue,
-//  const void * pvItemToQueue,
-//  TickType_t xTicksToWait
-// );
+    // Runs in interrupt context: only queue real received frames, use the ISR-safe call
+    if (notify == CAN2040_NOTIFY_RX) {
+        xQueueSendToBackFromISR(messageBuffer, msg, NULL);
+    }
+}
 
+void rx_task(void *params)
+{
+    struct can2040_msg msg;
+    while(true)
+    {
+        xQueueReceive(messageBuffer, &msg, portMAX_DELAY);
+        printf("RX id=0x%03lx dlc=%lu data0=%u\n",
+            msg.id, msg.dlc, msg.data[0]);
+    }
 }
 
 static void PIOx_IRQHandler(void)
@@ -50,20 +59,6 @@ void canbus_setup(void)
     can2040_start(&cbus, sys_clock, bitrate, gpio_rx, gpio_tx);
 }
 
-//  No loop in main_task. The task prints once and then exits. Wrap it in while (true)
-void main_task(__unused void *params)
-{
-    while(True)
-    {
-        struct can2040_msg message;
-        xQueueReceive(
-            messageBuffer,
-            &message,// void *pvBuffer, where we want it to go
-            portMAX_DELAY
-        );
-        printf("Message has been recieved\n");
-    }
-}
 
 int main()
 {
@@ -71,12 +66,15 @@ int main()
     stdio_init_all();
     int messageLength = 100;
     int itemSize = sizeof(struct can2040_msg);
-    canbus_setup();
+    // Queue has to be created before the setup
     messageBuffer =  xQueueCreate(messageLength, itemSize);
+    
+    canbus_setup();
 
     TaskHandle_t task;
-    xTaskCreate(main_task, "main_task",
+    xTaskCreate(rx_task, "rx_task",
                 MAIN_TASK_STACK_SIZE, NULL, MAIN_TASK_PRIORITY, &task);
+    
 
     vTaskStartScheduler();
     return 0;
