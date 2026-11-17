@@ -72,19 +72,19 @@ include src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/codegen:
 .PHONY : src/CMakeFiles/can_tx.dir/codegen
 
-src/CMakeFiles/can_tx.dir/tx.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/tx.c.obj: /Users/slcderek/5785\ Lab8/src/tx.c
-src/CMakeFiles/can_tx.dir/tx.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building C object src/CMakeFiles/can_tx.dir/tx.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/tx.c.obj -MF CMakeFiles/can_tx.dir/tx.c.obj.d -o CMakeFiles/can_tx.dir/tx.c.obj -c "/Users/slcderek/5785 Lab8/src/tx.c"
+src/CMakeFiles/can_tx.dir/can.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/can.c.obj: /Users/slcderek/5785\ Lab8/src/can.c
+src/CMakeFiles/can_tx.dir/can.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building C object src/CMakeFiles/can_tx.dir/can.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/can.c.obj -MF CMakeFiles/can_tx.dir/can.c.obj.d -o CMakeFiles/can_tx.dir/can.c.obj -c "/Users/slcderek/5785 Lab8/src/can.c"
 
-src/CMakeFiles/can_tx.dir/tx.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/tx.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/src/tx.c" > CMakeFiles/can_tx.dir/tx.c.i
+src/CMakeFiles/can_tx.dir/can.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/can.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/src/can.c" > CMakeFiles/can_tx.dir/can.c.i
 
-src/CMakeFiles/can_tx.dir/tx.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/tx.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/src/tx.c" -o CMakeFiles/can_tx.dir/tx.c.s
+src/CMakeFiles/can_tx.dir/can.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/can.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/src/can.c" -o CMakeFiles/can_tx.dir/can.c.s
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c
@@ -831,262 +831,52 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_56) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_56) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_57) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_57) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.i
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.s
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_58) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_58) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.i
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
 
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.s
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_59) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/portable/MemMang/heap_4.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_60) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/portable/MemMang/heap_4.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/portable/MemMang/heap_4.c" > CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/portable/MemMang/heap_4.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_61) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c" > CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/croutine.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_62) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/croutine.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/croutine.c" > CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/croutine.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/event_groups.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_63) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/event_groups.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/event_groups.c" > CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/event_groups.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/list.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_64) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/list.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/list.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/list.c" > CMakeFiles/can_tx.dir/__/lib/freertos/list.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/list.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/list.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/list.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/queue.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_65) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/queue.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/queue.c" > CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/queue.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/stream_buffer.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_66) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/stream_buffer.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/stream_buffer.c" > CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/stream_buffer.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/tasks.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_67) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/tasks.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/tasks.c" > CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/tasks.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.s
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/timers.c
-src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_68) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/timers.c"
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/timers.c" > CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.i
-
-src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/timers.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.s
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_69) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_70) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_71) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_72) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj: src/CMakeFiles/can_tx.dir/flags.make
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_73) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i
-
-src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s"
-	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_74) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_59) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i: cmake_force
@@ -1100,7 +890,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_uniqu
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_75) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_60) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i: cmake_force
@@ -1111,10 +901,514 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_f
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
 
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_61) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_62) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_63) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_64) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_65) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_66) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_67) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_68) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_69) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_70) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_71) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_72) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_73) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_74) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_75) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_76) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_77) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj: /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_78) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj -c /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_79) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_80) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_81) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_82) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/portable/MemMang/heap_4.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_83) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/portable/MemMang/heap_4.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/portable/MemMang/heap_4.c" > CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/portable/MemMang/heap_4.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/portable/MemMang/heap_4.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_84) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c" > CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/portable/ThirdParty/GCC/RP2040/port.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/croutine.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_85) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/croutine.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/croutine.c" > CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/croutine.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/croutine.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/event_groups.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_86) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/event_groups.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/event_groups.c" > CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/event_groups.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/event_groups.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/list.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_87) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/list.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/list.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/list.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/list.c" > CMakeFiles/can_tx.dir/__/lib/freertos/list.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/list.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/list.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/list.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/list.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/queue.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_88) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/queue.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/queue.c" > CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/queue.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/queue.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/stream_buffer.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_89) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/stream_buffer.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/stream_buffer.c" > CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/stream_buffer.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/stream_buffer.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/tasks.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_90) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/tasks.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/tasks.c" > CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/tasks.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/tasks.c.s
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj: /Users/slcderek/5785\ Lab8/lib/freertos/timers.c
+src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_91) "Building C object src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj -MF CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj.d -o CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.obj -c "/Users/slcderek/5785 Lab8/lib/freertos/timers.c"
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/Users/slcderek/5785 Lab8/lib/freertos/timers.c" > CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.i
+
+src/CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/Users/slcderek/5785 Lab8/lib/freertos/timers.c" -o CMakeFiles/can_tx.dir/__/lib/freertos/timers.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_92) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_93) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_94) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_95) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj: src/CMakeFiles/can_tx.dir/flags.make
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_96) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c > CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i
+
+src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s"
+	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s
+
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_76) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_97) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.i: cmake_force
@@ -1128,7 +1422,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj: /Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_77) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_98) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj -c /Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.i: cmake_force
@@ -1142,7 +1436,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw4
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj: /Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_78) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_99) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj -c /Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.i: cmake_force
@@ -1156,7 +1450,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw4
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj: /Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_79) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_100) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj -c /Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.i: cmake_force
@@ -1170,7 +1464,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw4
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj: /Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_80) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_101) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj -c /Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.i: cmake_force
@@ -1184,7 +1478,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw4
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_81) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_102) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.i: cmake_force
@@ -1198,7 +1492,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_82) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_103) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.i: cmake_force
@@ -1212,7 +1506,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_83) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_104) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.i: cmake_force
@@ -1226,7 +1520,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_p
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_84) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_105) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i: cmake_force
@@ -1240,7 +1534,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_d
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_85) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_106) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.i: cmake_force
@@ -1254,7 +1548,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj: src/CMakeFiles/can_tx.dir/flags.make
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj: src/CMakeFiles/can_tx.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_86) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_107) "Building C object src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj"
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj -MF CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj.d -o CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj -c /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c
 
 src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.i: cmake_force
@@ -1267,7 +1561,7 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async
 
 # Object files for target can_tx
 can_tx_OBJECTS = \
-"CMakeFiles/can_tx.dir/tx.c.obj" \
+"CMakeFiles/can_tx.dir/can.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2040/pico_platform/platform.c.obj" \
@@ -1322,7 +1616,30 @@ can_tx_OBJECTS = \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj" \
-"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj" \
+"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj" \
@@ -1340,8 +1657,6 @@ can_tx_OBJECTS = \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj" \
-"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj" \
-"CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj" \
 "CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj" \
@@ -1357,7 +1672,7 @@ can_tx_OBJECTS = \
 # External object files for target can_tx
 can_tx_EXTERNAL_OBJECTS =
 
-src/can_tx.elf: src/CMakeFiles/can_tx.dir/tx.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/can.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2040/pico_platform/platform.c.obj
@@ -1412,7 +1727,30 @@ src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_c
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
-src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj
+src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_freertos.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj
@@ -1430,8 +1768,6 @@ src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_c
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj
-src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj
-src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj
@@ -1448,7 +1784,7 @@ src/can_tx.elf: src/libcan2040.a
 src/can_tx.elf: pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S
 src/can_tx.elf: /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_crt0/rp2040/memmap_default.ld
 src/can_tx.elf: src/CMakeFiles/can_tx.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_87) "Linking CXX executable can_tx.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/slcderek/5785 Lab8/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_108) "Linking CXX executable can_tx.elf"
 	cd "/Users/slcderek/5785 Lab8/build/src" && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/can_tx.dir/link.txt --verbose=$(VERBOSE)
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-objdump -h "/Users/slcderek/5785 Lab8/build/src/can_tx.elf" > can_tx.dis
 	cd "/Users/slcderek/5785 Lab8/build/src" && /opt/homebrew/bin/arm-none-eabi-objdump -d "/Users/slcderek/5785 Lab8/build/src/can_tx.elf" >> can_tx.dis

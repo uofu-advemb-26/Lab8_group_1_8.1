@@ -61,11 +61,4 @@ src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio
  /Users/slcderek/pico/pico-sdk/src/common/pico_sync/include/pico/lock_core.h \
  /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_sync/include/hardware/sync.h \
  /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
- /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
- /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
- /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/uart.h \
- /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/uart.h \
- /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/dreq.h \
- /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h \
- /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
- /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h
+ /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h

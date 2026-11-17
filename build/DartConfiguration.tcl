@@ -11,7 +11,7 @@ BuildDirectory: /Users/slcderek/5785 Lab8/build
 CostDataFile: 
 
 # Site is something like machine.domain, i.e. pragmatic.crd
-Site: dereks-air-4.uconnect.utah.edu
+Site: Dereks-MacBook-Air-4.local
 
 # Build name is osname-revision-compiler, i.e. Linux-2.4.2-2smp-c++
 BuildName: PICO-make

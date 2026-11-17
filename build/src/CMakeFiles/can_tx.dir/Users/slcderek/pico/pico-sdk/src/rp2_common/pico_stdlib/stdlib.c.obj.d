@@ -65,4 +65,8 @@ src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdli
  /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h \
  /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
  /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h \
- /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h
+ /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+ /Users/slcderek/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info.h \
+ /Users/slcderek/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/defs.h \
+ /Users/slcderek/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/structure.h \
+ /Users/slcderek/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/code.h

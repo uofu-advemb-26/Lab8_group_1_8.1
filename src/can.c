@@ -35,6 +35,28 @@ void rx_task(void *params)
     }
 }
 
+#define BABBLE_DELAY_US 0   //weraise this to slow the babbler down
+void send_task(void *params)
+{
+    struct can2040_msg tx = { .dlc = 1 };
+#ifdef BABBLER
+    tx.id = 0x001;                       // high priority, nonstop
+#else
+    tx.id = 0x7FF;                       // low priority, periodic
+#endif
+    while(true)
+    {
+        tx.data[0]++;
+        int rc = can2040_transmit(&cbus, &tx);
+#ifdef BABBLER
+        if (rc < 0) taskYIELD();
+        busy_wait_us(BABBLE_DELAY_US);
+#else
+        vTaskDelay(pdMS_TO_TICKS(100));
+#endif
+    }
+}
+
 static void PIOx_IRQHandler(void)
 {
     can2040_pio_irq_handler(&cbus);
@@ -70,6 +92,9 @@ int main()
     messageBuffer =  xQueueCreate(messageLength, itemSize);
     
     canbus_setup();
+
+    xTaskCreate(send_task, "send_task",
+                MAIN_TASK_STACK_SIZE, NULL, MAIN_TASK_PRIORITY, NULL);
 
     TaskHandle_t task;
     xTaskCreate(rx_task, "rx_task",

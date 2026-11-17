@@ -72,7 +72,7 @@ src/CMakeFiles/can_tx.dir/tx.c.obj: /Users/slcderek/5785\ Lab8/src/tx.c \
  /Users/slcderek/pico/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h \
  /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
  /Users/slcderek/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h \
- /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
+ /Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
  /Users/slcderek/5785\ Lab8/lib/freertos/include/FreeRTOS.h \
  /Users/slcderek/5785\ Lab8/lib/freertos/include/projdefs.h \
  /Users/slcderek/5785\ Lab8/lib/freertos/include/portable.h \

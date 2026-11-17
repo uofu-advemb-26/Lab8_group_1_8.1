@@ -3,7 +3,8 @@ include(${CAN_PATH}/can2040.cmake)
 
 # Two binaries: can_rx (receiver, can.c) and can_tx (sender, tx.c)
 add_executable(can_rx can.c)
-add_executable(can_tx tx.c)
+add_executable(can_tx can.c)
+target_compile_definitions(can_tx PRIVATE BABBLER)
 
 foreach(t can_rx can_tx)
   target_link_libraries(${t} PRIVATE
@@ -15,8 +16,8 @@ foreach(t can_rx can_tx)
   )
 
   # Modify to enable/disable output over UART/USB (mutually exclusive).
-  pico_enable_stdio_uart(${t} 1)
-  pico_enable_stdio_usb(${t} 0)
+  pico_enable_stdio_uart(${t} 0)
+  pico_enable_stdio_usb(${t} 1)
 
   # The CYW43 is the Wifi/Bluetooth module (pico_w), needed for LED support.
   if(PICO_CYW43_SUPPORTED)

@@ -304,6 +304,492 @@ Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.s:
 	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.s
 .PHONY : Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.s
 
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.obj: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.i: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
+
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.s: Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
+
 Users/slcderek/pico/pico-sdk/src/common/hardware_claim/claim.obj: Users/slcderek/pico/pico-sdk/src/common/hardware_claim/claim.c.obj
 .PHONY : Users/slcderek/pico/pico-sdk/src/common/hardware_claim/claim.obj
 
@@ -1733,6 +2219,33 @@ Users/slcderek/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp204
 	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
 .PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
 
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.obj: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.i: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.s: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
+
 Users/slcderek/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.obj: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
 .PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.obj
 
@@ -2136,8 +2649,6 @@ Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.obj: User
 # target to build an object file
 Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj:
 	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can2040.dir/build.make src/CMakeFiles/can2040.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj
 .PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj
 
 Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.i: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
@@ -2146,8 +2657,6 @@ Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.i: Users/
 # target to preprocess a source file
 Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i:
 	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can2040.dir/build.make src/CMakeFiles/can2040.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
 .PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
 
 Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.s: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
@@ -2156,9 +2665,88 @@ Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.s: Users/
 # target to generate assembly for a file
 Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s:
 	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can2040.dir/build.make src/CMakeFiles/can2040.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
 .PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.obj: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.i: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.s: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.obj: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.i: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.s: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.obj: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.obj
+
+# target to build an object file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.i: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.i
+
+# target to preprocess a source file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
+
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.s: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.s
+
+# target to generate assembly for a file
+Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s:
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
+.PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
 
 Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.obj: Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj
 .PHONY : Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.obj
@@ -2490,6 +3078,7 @@ can.obj: can.c.obj
 # target to build an object file
 can.c.obj:
 	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/can.c.obj
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/can.c.obj
 .PHONY : can.c.obj
 
 can.i: can.c.i
@@ -2498,6 +3087,7 @@ can.i: can.c.i
 # target to preprocess a source file
 can.c.i:
 	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/can.c.i
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/can.c.i
 .PHONY : can.c.i
 
 can.s: can.c.s
@@ -2506,31 +3096,8 @@ can.s: can.c.s
 # target to generate assembly for a file
 can.c.s:
 	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/can.c.s
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/can.c.s
 .PHONY : can.c.s
-
-tx.obj: tx.c.obj
-.PHONY : tx.obj
-
-# target to build an object file
-tx.c.obj:
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/tx.c.obj
-.PHONY : tx.c.obj
-
-tx.i: tx.c.i
-.PHONY : tx.i
-
-# target to preprocess a source file
-tx.c.i:
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/tx.c.i
-.PHONY : tx.c.i
-
-tx.s: tx.c.s
-.PHONY : tx.s
-
-# target to generate assembly for a file
-tx.c.s:
-	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/tx.c.s
-.PHONY : tx.c.s
 
 # Help Target
 help:
@@ -2558,6 +3125,60 @@ help:
 	@echo "... Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.obj"
 	@echo "... Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.i"
 	@echo "... Users/slcderek/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.s"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.i"
+	@echo "... Users/slcderek/pico/pico-sdk/lib/tinyusb/src/tusb.s"
 	@echo "... Users/slcderek/pico/pico-sdk/src/common/hardware_claim/claim.obj"
 	@echo "... Users/slcderek/pico/pico-sdk/src/common/hardware_claim/claim.i"
 	@echo "... Users/slcderek/pico/pico-sdk/src/common/hardware_claim/claim.s"
@@ -2706,6 +3327,9 @@ help:
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_double/double_math.i"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_double/double_math.s"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.i"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.s"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.obj"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.obj"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.i"
@@ -2749,6 +3373,15 @@ help:
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.obj"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.i"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.s"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.i"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.s"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.i"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.s"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.obj"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.i"
+	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.s"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.obj"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.i"
 	@echo "... Users/slcderek/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.s"
@@ -2788,9 +3421,6 @@ help:
 	@echo "... can.obj"
 	@echo "... can.i"
 	@echo "... can.s"
-	@echo "... tx.obj"
-	@echo "... tx.i"
-	@echo "... tx.s"
 .PHONY : help
 
 

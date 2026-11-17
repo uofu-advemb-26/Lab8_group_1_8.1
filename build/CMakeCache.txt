@@ -380,7 +380,7 @@ PIOASM_INSTALL_DIR:PATH=/Users/slcderek/5785 Lab8/build/pioasm-install
 RENODE:FILEPATH=/Applications/Renode.app/Contents/MacOS/renode
 
 //Name of the computer/site where compile is being run
-SITE:STRING=dereks-air-4.uconnect.utah.edu
+SITE:STRING=Dereks-MacBook-Air-4.local
 
 //Value Computed by CMake
 myproject_BINARY_DIR:STATIC=/Users/slcderek/5785 Lab8/build

@@ -32,13 +32,10 @@ c043dcdd22d485921c4ec0f0d0e9d9d4 CMakeFiles/NightlyUpdate
 42a1f91e3beaea60324481ac6061b325 pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
 3a78fe60b0c86ba7fecf986971ae2605 pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S
 4ce63f7696fee4fa3c9b8217a541d4a3 pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/cyw43_driver_picow_cyw43_bus_pio_spi_pio_h
-4ce63f7696fee4fa3c9b8217a541d4a3 pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/pioasmBuild
 cedd93311e0539319ea881ff3c0ad4be pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/pioasmBuild-complete
 bb287e4e22474b1b4b32a2205b9ee75c pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h
-7876ddb83ec2f83b4fec03d99e344be7 pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-build
 9482e9665004cc16a910136a3539044c pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-configure
 bfbbb7ebdcad084eff7e031e96a00015 pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-download
-8a7a7ee71acd31376a91459b4d5cf295 pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-install
 33a5add54b36da71f9636453628bf81c pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-mkdir
 e9abe5d22732daa6112d8e19980fb223 pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-patch
 d1fbf4ed2895ee2ad056b39e8b3a1f97 pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-update

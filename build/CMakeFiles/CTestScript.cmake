@@ -62,7 +62,7 @@ set(CTEST_MEMORYCHECK_SANITIZER_OPTIONS "")
 set(CTEST_MEMORYCHECK_SUPPRESSIONS_FILE "")
 
 # CTest Submit Step
-set(CTEST_SITE "dereks-air-4.uconnect.utah.edu")
+set(CTEST_SITE "Dereks-MacBook-Air-4.local")
 set(CTEST_BUILD_NAME "PICO-make")
 set(CTEST_SUBMIT_URL "http://")
 set(CTEST_SUBMIT_INACTIVITY_TIMEOUT "")
