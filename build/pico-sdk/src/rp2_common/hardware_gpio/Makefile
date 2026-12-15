@@ -57,10 +57,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab5"
+CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab8"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab5/build"
+CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab8/build"
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -97,14 +97,14 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	cd "/Users/slcderek/5785 Lab5/build" && $(CMAKE_COMMAND) -E cmake_progress_start "/Users/slcderek/5785 Lab5/build/CMakeFiles" "/Users/slcderek/5785 Lab5/build/pico-sdk/src/rp2_common/hardware_gpio//CMakeFiles/progress.marks"
-	cd "/Users/slcderek/5785 Lab5/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2_common/hardware_gpio/all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/slcderek/5785 Lab5/build/CMakeFiles" 0
+	cd "/Users/slcderek/5785 Lab8/build" && $(CMAKE_COMMAND) -E cmake_progress_start "/Users/slcderek/5785 Lab8/build/CMakeFiles" "/Users/slcderek/5785 Lab8/build/pico-sdk/src/rp2_common/hardware_gpio//CMakeFiles/progress.marks"
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2_common/hardware_gpio/all
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/slcderek/5785 Lab8/build/CMakeFiles" 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd "/Users/slcderek/5785 Lab5/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2_common/hardware_gpio/clean
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2_common/hardware_gpio/clean
 .PHONY : clean
 
 # The main clean target
@@ -113,17 +113,17 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd "/Users/slcderek/5785 Lab5/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2_common/hardware_gpio/preinstall
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2_common/hardware_gpio/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd "/Users/slcderek/5785 Lab5/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2_common/hardware_gpio/preinstall
+	cd "/Users/slcderek/5785 Lab8/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2_common/hardware_gpio/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd "/Users/slcderek/5785 Lab5/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd "/Users/slcderek/5785 Lab8/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Help Target
@@ -146,6 +146,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd "/Users/slcderek/5785 Lab5/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd "/Users/slcderek/5785 Lab8/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

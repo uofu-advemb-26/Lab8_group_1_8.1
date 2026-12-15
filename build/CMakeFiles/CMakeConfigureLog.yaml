@@ -36,6 +36,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -43,8 +44,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -79,6 +78,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -92,8 +92,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -148,6 +146,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -161,8 +160,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -217,6 +214,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -230,8 +228,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -286,6 +282,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -299,8 +296,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -355,6 +350,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -368,8 +364,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -386,7 +380,7 @@ events:
       - "lib/freertos/portable/ThirdParty/GCC/RP2040/CMakeLists.txt:17 (project)"
     message: |
       The target system is: PICO -  - cortex-m0plus
-      The host system is: Darwin - 23.2.0 - arm64
+      The host system is: Darwin - 27.2.0 - arm64
   -
     kind: "find-v1"
     backtrace:
@@ -424,6 +418,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -431,8 +426,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -454,6 +447,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/pkg/env/global/bin/gmake"
       - "/Library/Apple/usr/bin/gmake"
       - "/Applications/Wireshark.app/Contents/MacOS/gmake"
       - "/Applications/VMware Fusion.app/Contents/Public/gmake"
@@ -461,8 +455,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/gmake"
       - "/usr/local/go/bin/gmake"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/gmake"
-      - "/Users/slcderek/.nix-profile/bin/gmake"
-      - "/nix/var/nix/profiles/default/bin/gmake"
       - "/Users/slcderek/.local/bin/gmake"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/gmake"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/gmake"
@@ -496,6 +488,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -509,8 +502,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -566,6 +557,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -579,8 +571,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -678,6 +668,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -691,8 +682,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -723,7 +712,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
       
       The C compiler identification is GNU, found in:
-        /Users/slcderek/5785 Lab5/build/CMakeFiles/4.4.4/CompilerIdC/CMakeCCompilerId.o
+        /Users/slcderek/5785 Lab8/build/CMakeFiles/4.4.4/CompilerIdC/CMakeCCompilerId.o
       
   -
     kind: "find-v1"
@@ -762,6 +751,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -769,8 +759,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -795,6 +783,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -808,8 +797,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -857,6 +844,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -864,8 +852,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -890,6 +876,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -903,8 +890,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -952,6 +937,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -959,8 +945,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -985,6 +969,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -998,8 +983,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -1047,6 +1030,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -1054,8 +1038,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -1080,6 +1062,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -1093,8 +1076,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -1142,6 +1123,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -1149,8 +1131,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -1175,6 +1155,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -1188,8 +1169,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -1237,6 +1216,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -1244,8 +1224,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -1270,6 +1248,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -1283,8 +1262,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -1332,6 +1309,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -1339,8 +1317,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -1362,6 +1338,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-dlltool"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-dlltool"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-dlltool"
+      - "/pkg/env/global/bin/arm-none-eabi-dlltool"
       - "/Library/Apple/usr/bin/arm-none-eabi-dlltool"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-dlltool"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-dlltool"
@@ -1369,8 +1346,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-dlltool"
       - "/usr/local/go/bin/arm-none-eabi-dlltool"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-dlltool"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-dlltool"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-dlltool"
       - "/Users/slcderek/.local/bin/arm-none-eabi-dlltool"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-dlltool"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-dlltool"
@@ -1391,6 +1366,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dlltool"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
+      - "/pkg/env/global/bin/dlltool"
       - "/Library/Apple/usr/bin/dlltool"
       - "/Applications/Wireshark.app/Contents/MacOS/dlltool"
       - "/Applications/VMware Fusion.app/Contents/Public/dlltool"
@@ -1398,8 +1374,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/dlltool"
       - "/usr/local/go/bin/dlltool"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/dlltool"
-      - "/Users/slcderek/.nix-profile/bin/dlltool"
-      - "/nix/var/nix/profiles/default/bin/dlltool"
       - "/Users/slcderek/.local/bin/dlltool"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/dlltool"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/dlltool"
@@ -1424,6 +1398,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -1437,8 +1412,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -1486,6 +1459,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -1493,8 +1467,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -1519,6 +1491,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -1532,8 +1505,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -1581,6 +1552,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -1588,8 +1560,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -1611,6 +1581,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-tapi"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-tapi"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-tapi"
+      - "/pkg/env/global/bin/arm-none-eabi-tapi"
       - "/Library/Apple/usr/bin/arm-none-eabi-tapi"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-tapi"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-tapi"
@@ -1618,8 +1589,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-tapi"
       - "/usr/local/go/bin/arm-none-eabi-tapi"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-tapi"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-tapi"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-tapi"
       - "/Users/slcderek/.local/bin/arm-none-eabi-tapi"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-tapi"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-tapi"
@@ -1640,6 +1609,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/pkg/env/global/bin/tapi"
       - "/Library/Apple/usr/bin/tapi"
       - "/Applications/Wireshark.app/Contents/MacOS/tapi"
       - "/Applications/VMware Fusion.app/Contents/Public/tapi"
@@ -1647,8 +1617,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/tapi"
       - "/usr/local/go/bin/tapi"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/tapi"
-      - "/Users/slcderek/.nix-profile/bin/tapi"
-      - "/nix/var/nix/profiles/default/bin/tapi"
       - "/Users/slcderek/.local/bin/tapi"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/tapi"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/tapi"
@@ -1673,6 +1641,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -1686,8 +1655,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -1737,6 +1704,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -1744,8 +1712,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -1767,6 +1733,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ar-15.2"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ar-15.2"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ar-15.2"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ar-15.2"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ar-15.2"
@@ -1774,8 +1741,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ar-15.2"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ar-15.2"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ar-15.2"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-15.2"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-15.2"
@@ -1796,6 +1761,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ar-15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ar-15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ar-15"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ar-15"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ar-15"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ar-15"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ar-15"
@@ -1803,8 +1769,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ar-15"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ar-15"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ar-15"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ar-15"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ar-15"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ar-15"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-15"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-15"
@@ -1825,6 +1789,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ar15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ar15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ar15"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ar15"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ar15"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ar15"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ar15"
@@ -1832,8 +1797,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ar15"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ar15"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ar15"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ar15"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ar15"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ar15"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar15"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar15"
@@ -1858,6 +1821,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -1871,8 +1835,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -1922,6 +1884,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -1929,8 +1892,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -1952,6 +1913,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ranlib-15.2"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ranlib-15.2"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ranlib-15.2"
@@ -1959,8 +1921,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ranlib-15.2"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ranlib-15.2"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ranlib-15.2"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-15.2"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-15.2"
@@ -1981,6 +1941,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ranlib-15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ranlib-15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ranlib-15"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ranlib-15"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ranlib-15"
@@ -1988,8 +1949,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ranlib-15"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ranlib-15"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ranlib-15"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-15"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-15"
@@ -2010,6 +1969,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ranlib15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ranlib15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ranlib15"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ranlib15"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ranlib15"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ranlib15"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ranlib15"
@@ -2017,8 +1977,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ranlib15"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ranlib15"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ranlib15"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ranlib15"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ranlib15"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ranlib15"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib15"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib15"
@@ -2043,6 +2001,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -2056,8 +2015,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -2113,6 +2070,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -2126,8 +2084,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -2225,6 +2181,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -2238,8 +2195,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -2270,7 +2225,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
       
       The CXX compiler identification is GNU, found in:
-        /Users/slcderek/5785 Lab5/build/CMakeFiles/4.4.4/CompilerIdCXX/CMakeCXXCompilerId.o
+        /Users/slcderek/5785 Lab8/build/CMakeFiles/4.4.4/CompilerIdCXX/CMakeCXXCompilerId.o
       
   -
     kind: "find-v1"
@@ -2311,6 +2266,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -2318,8 +2274,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -2341,6 +2295,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ar-15.2"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ar-15.2"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ar-15.2"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ar-15.2"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ar-15.2"
@@ -2348,8 +2303,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ar-15.2"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ar-15.2"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ar-15.2"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ar-15.2"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-15.2"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-15.2"
@@ -2370,6 +2323,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ar-15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ar-15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ar-15"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ar-15"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ar-15"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ar-15"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ar-15"
@@ -2377,8 +2331,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ar-15"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ar-15"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ar-15"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ar-15"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ar-15"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ar-15"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-15"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-15"
@@ -2399,6 +2351,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ar15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ar15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ar15"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ar15"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ar15"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ar15"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ar15"
@@ -2406,8 +2359,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ar15"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ar15"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ar15"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ar15"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ar15"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ar15"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar15"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar15"
@@ -2432,6 +2383,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -2445,8 +2397,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -2496,6 +2446,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -2503,8 +2454,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -2526,6 +2475,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ranlib-15.2"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ranlib-15.2"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ranlib-15.2"
@@ -2533,8 +2483,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ranlib-15.2"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ranlib-15.2"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ranlib-15.2"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ranlib-15.2"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-15.2"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-15.2"
@@ -2555,6 +2503,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ranlib-15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ranlib-15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ranlib-15"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ranlib-15"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ranlib-15"
@@ -2562,8 +2511,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ranlib-15"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ranlib-15"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ranlib-15"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ranlib-15"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-15"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-15"
@@ -2584,6 +2531,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ranlib15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ranlib15"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ranlib15"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ranlib15"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ranlib15"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ranlib15"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ranlib15"
@@ -2591,8 +2539,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ranlib15"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ranlib15"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ranlib15"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ranlib15"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ranlib15"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ranlib15"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib15"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib15"
@@ -2617,6 +2563,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -2630,8 +2577,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -2651,8 +2596,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/Users/slcderek/5785 Lab5/build/CMakeFiles/CMakeScratch/TryCompile-wvzaTN"
-      binary: "/Users/slcderek/5785 Lab5/build/CMakeFiles/CMakeScratch/TryCompile-wvzaTN"
+      source: "/Users/slcderek/5785 Lab8/build/CMakeFiles/CMakeScratch/TryCompile-KarHlB"
+      binary: "/Users/slcderek/5785 Lab8/build/CMakeFiles/CMakeScratch/TryCompile-KarHlB"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "-mcpu=cortex-m0plus -mthumb"
@@ -2663,12 +2608,12 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/Users/slcderek/5785 Lab5/build/CMakeFiles/CMakeScratch/TryCompile-wvzaTN'
+        Change Dir: '/Users/slcderek/5785 Lab8/build/CMakeFiles/CMakeScratch/TryCompile-KarHlB'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_6ff36/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_6ff36.dir/build.make CMakeFiles/cmTC_6ff36.dir/build
-        Building C object CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj
-        /opt/homebrew/bin/arm-none-eabi-gcc   -mcpu=cortex-m0plus -mthumb  -std=gnu11   -v -o CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f1cce/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_f1cce.dir/build.make CMakeFiles/cmTC_f1cce.dir/build
+        Building C object CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj
+        /opt/homebrew/bin/arm-none-eabi-gcc   -mcpu=cortex-m0plus -mthumb  -std=gnu11   -v -o CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/opt/homebrew/bin/arm-none-eabi-gcc
         Target: arm-none-eabi
@@ -2676,8 +2621,8 @@ events:
         Thread model: single
         Supported LTO compression algorithms: zlib
         gcc version 15.2.1 20251203 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_6ff36.dir/'
-         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/cc1 -quiet -v -imultilib thumb/v6-m/nofp -iprefix /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/ -isysroot /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_6ff36.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -mlibarch=armv6s-m -march=armv6s-m -std=gnu11 -version -o /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccs145lj.s
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_f1cce.dir/'
+         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/cc1 -quiet -v -imultilib thumb/v6-m/nofp -iprefix /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/ -isysroot /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_f1cce.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -mlibarch=armv6s-m -march=armv6s-m -std=gnu11 -version -o /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cckUFhyW.s
         GNU C11 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) version 15.2.1 20251203 (arm-none-eabi)
         	compiled by GNU C version Apple LLVM 13.0.0 (clang-1300.0.29.30), GMP version 6.2.1, MPFR version 3.1.6, MPC version 1.0.3, isl version isl-0.15-1-g835ea3a-GMP
         
@@ -2694,14 +2639,14 @@ events:
          /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/include
         End of search list.
         Compiler executable checksum: 102968aafa3cff165d00ca07963f2f7f
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_6ff36.dir/'
-         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/as -v -march=armv6s-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccs145lj.s
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_f1cce.dir/'
+         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/as -v -march=armv6s-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cckUFhyW.s
         GNU assembler version 2.45.1 (arm-none-eabi) using BFD version (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 2.45.1.20251203
         COMPILER_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/
         LIBRARY_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_6ff36.elf
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6ff36.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_f1cce.elf
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1cce.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/opt/homebrew/bin/arm-none-eabi-gcc
         COLLECT_LTO_WRAPPER=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper
@@ -2712,11 +2657,11 @@ events:
         gcc version 15.2.1 20251203 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 
         COMPILER_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/
         LIBRARY_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_6ff36.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_6ff36.elf.'
-         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2 -plugin /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so -plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper -plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cc4kBPZq.res --sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -X -o cmTC_6ff36.elf -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1 -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib --build-id=none CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_f1cce.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_f1cce.elf.'
+         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2 -plugin /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so -plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper -plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cc0w725Z.res --sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -X -o cmTC_f1cce.elf -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1 -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib --build-id=none CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj
         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld: warning: cannot find entry symbol _start; defaulting to 00008000
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_6ff36.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_6ff36.elf.'
-        /opt/homebrew/bin/arm-none-eabi-gcc -mcpu=cortex-m0plus -mthumb  -Wl,--build-id=none -nostdlib  -v CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj -o cmTC_6ff36.elf
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_f1cce.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_f1cce.elf.'
+        /opt/homebrew/bin/arm-none-eabi-gcc -mcpu=cortex-m0plus -mthumb  -Wl,--build-id=none -nostdlib  -v CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj -o cmTC_f1cce.elf
         
       exitCode: 0
   -
@@ -2749,12 +2694,12 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/Users/slcderek/5785 Lab5/build/CMakeFiles/CMakeScratch/TryCompile-wvzaTN']
+        ignore line: [Change Dir: '/Users/slcderek/5785 Lab8/build/CMakeFiles/CMakeScratch/TryCompile-KarHlB']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_6ff36/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_6ff36.dir/build.make CMakeFiles/cmTC_6ff36.dir/build]
-        ignore line: [Building C object CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj]
-        ignore line: [/opt/homebrew/bin/arm-none-eabi-gcc   -mcpu=cortex-m0plus -mthumb  -std=gnu11   -v -o CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f1cce/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_f1cce.dir/build.make CMakeFiles/cmTC_f1cce.dir/build]
+        ignore line: [Building C object CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/opt/homebrew/bin/arm-none-eabi-gcc   -mcpu=cortex-m0plus -mthumb  -std=gnu11   -v -o CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/opt/homebrew/bin/arm-none-eabi-gcc]
         ignore line: [Target: arm-none-eabi]
@@ -2762,8 +2707,8 @@ events:
         ignore line: [Thread model: single]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 15.2.1 20251203 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_6ff36.dir/']
-        ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/cc1 -quiet -v -imultilib thumb/v6-m/nofp -iprefix /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/ -isysroot /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_6ff36.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -mlibarch=armv6s-m -march=armv6s-m -std=gnu11 -version -o /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccs145lj.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_f1cce.dir/']
+        ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/cc1 -quiet -v -imultilib thumb/v6-m/nofp -iprefix /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/ -isysroot /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_f1cce.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -mlibarch=armv6s-m -march=armv6s-m -std=gnu11 -version -o /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cckUFhyW.s]
         ignore line: [GNU C11 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) version 15.2.1 20251203 (arm-none-eabi)]
         ignore line: [	compiled by GNU C version Apple LLVM 13.0.0 (clang-1300.0.29.30)  GMP version 6.2.1  MPFR version 3.1.6  MPC version 1.0.3  isl version isl-0.15-1-g835ea3a-GMP]
         ignore line: []
@@ -2780,14 +2725,14 @@ events:
         ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 102968aafa3cff165d00ca07963f2f7f]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_6ff36.dir/']
-        ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/as -v -march=armv6s-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccs145lj.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_f1cce.dir/']
+        ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/as -v -march=armv6s-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cckUFhyW.s]
         ignore line: [GNU assembler version 2.45.1 (arm-none-eabi) using BFD version (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 2.45.1.20251203]
         ignore line: [COMPILER_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/]
         ignore line: [LIBRARY_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_6ff36.elf]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6ff36.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_f1cce.elf]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1cce.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/opt/homebrew/bin/arm-none-eabi-gcc]
         ignore line: [COLLECT_LTO_WRAPPER=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper]
@@ -2798,17 +2743,17 @@ events:
         ignore line: [gcc version 15.2.1 20251203 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) ]
         ignore line: [COMPILER_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/]
         ignore line: [LIBRARY_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_6ff36.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_6ff36.elf.']
-        link line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2 -plugin /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so -plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper -plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cc4kBPZq.res --sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -X -o cmTC_6ff36.elf -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1 -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib --build-id=none CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_f1cce.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_f1cce.elf.']
+        link line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2 -plugin /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so -plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper -plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cc0w725Z.res --sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -X -o cmTC_f1cce.elf -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1 -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib --build-id=none CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj]
           arg [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cc4kBPZq.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//cc0w725Z.res] ==> ignore
           arg [--sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi] ==> ignore
           arg [-X] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_6ff36.elf] ==> ignore
+          arg [cmTC_f1cce.elf] ==> ignore
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp]
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp]
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp]
@@ -2817,11 +2762,11 @@ events:
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib]
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib]
           arg [--build-id=none] ==> ignore
-          arg [CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj] ==> ignore
+          arg [CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj] ==> ignore
         ignore line: [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld: warning: cannot find entry symbol _start]
         ignore line: [ defaulting to 00008000]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_6ff36.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_6ff36.elf.']
-        ignore line: [/opt/homebrew/bin/arm-none-eabi-gcc -mcpu=cortex-m0plus -mthumb  -Wl --build-id=none -nostdlib  -v CMakeFiles/cmTC_6ff36.dir/CMakeCCompilerABI.c.obj -o cmTC_6ff36.elf]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_f1cce.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_f1cce.elf.']
+        ignore line: [/opt/homebrew/bin/arm-none-eabi-gcc -mcpu=cortex-m0plus -mthumb  -Wl --build-id=none -nostdlib  -v CMakeFiles/cmTC_f1cce.dir/CMakeCCompilerABI.c.obj -o cmTC_f1cce.elf]
         ignore line: []
         ignore line: []
         collapse library dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp] ==> [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp]
@@ -2846,8 +2791,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/slcderek/5785 Lab5/build/CMakeFiles/CMakeScratch/TryCompile-0sXcVJ"
-      binary: "/Users/slcderek/5785 Lab5/build/CMakeFiles/CMakeScratch/TryCompile-0sXcVJ"
+      source: "/Users/slcderek/5785 Lab8/build/CMakeFiles/CMakeScratch/TryCompile-AwyfP1"
+      binary: "/Users/slcderek/5785 Lab8/build/CMakeFiles/CMakeScratch/TryCompile-AwyfP1"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "-mcpu=cortex-m0plus -mthumb"
       CMAKE_CXX_FLAGS_DEBUG: "-Og -g"
@@ -2859,12 +2804,12 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/Users/slcderek/5785 Lab5/build/CMakeFiles/CMakeScratch/TryCompile-0sXcVJ'
+        Change Dir: '/Users/slcderek/5785 Lab8/build/CMakeFiles/CMakeScratch/TryCompile-AwyfP1'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_277c7/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_277c7.dir/build.make CMakeFiles/cmTC_277c7.dir/build
-        Building CXX object CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj
-        /opt/homebrew/bin/arm-none-eabi-g++   -mcpu=cortex-m0plus -mthumb  -std=gnu++17   -v -o CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_32808/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_32808.dir/build.make CMakeFiles/cmTC_32808.dir/build
+        Building CXX object CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj
+        /opt/homebrew/bin/arm-none-eabi-g++   -mcpu=cortex-m0plus -mthumb  -std=gnu++17   -v -o CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/opt/homebrew/bin/arm-none-eabi-g++
         Target: arm-none-eabi
@@ -2872,8 +2817,8 @@ events:
         Thread model: single
         Supported LTO compression algorithms: zlib
         gcc version 15.2.1 20251203 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_277c7.dir/'
-         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/cc1plus -quiet -v -imultilib thumb/v6-m/nofp -iprefix /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/ -isysroot /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_277c7.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -mlibarch=armv6s-m -march=armv6s-m -std=gnu++17 -version -o /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccVDMGLd.s
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_32808.dir/'
+         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/cc1plus -quiet -v -imultilib thumb/v6-m/nofp -iprefix /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/ -isysroot /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_32808.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -mlibarch=armv6s-m -march=armv6s-m -std=gnu++17 -version -o /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccGR6QEr.s
         GNU C++17 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) version 15.2.1 20251203 (arm-none-eabi)
         	compiled by GNU C version Apple LLVM 13.0.0 (clang-1300.0.29.30), GMP version 6.2.1, MPFR version 3.1.6, MPC version 1.0.3, isl version isl-0.15-1-g835ea3a-GMP
         
@@ -2896,14 +2841,14 @@ events:
          /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/include
         End of search list.
         Compiler executable checksum: 70dd2b75a43d778853878c77fa3ca703
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_277c7.dir/'
-         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/as -v -march=armv6s-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccVDMGLd.s
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_32808.dir/'
+         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/as -v -march=armv6s-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccGR6QEr.s
         GNU assembler version 2.45.1 (arm-none-eabi) using BFD version (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 2.45.1.20251203
         COMPILER_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/
         LIBRARY_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_277c7.elf
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_277c7.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_32808.elf
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_32808.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/opt/homebrew/bin/arm-none-eabi-g++
         COLLECT_LTO_WRAPPER=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper
@@ -2914,11 +2859,11 @@ events:
         gcc version 15.2.1 20251203 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 
         COMPILER_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/
         LIBRARY_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_277c7.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_277c7.elf.'
-         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2 -plugin /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so -plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper -plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccDU0lLV.res --sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -X -o cmTC_277c7.elf -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1 -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib --build-id=none CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_32808.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_32808.elf.'
+         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2 -plugin /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so -plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper -plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccYu5gSZ.res --sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -X -o cmTC_32808.elf -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1 -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib --build-id=none CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj
         /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld: warning: cannot find entry symbol _start; defaulting to 00008000
-        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_277c7.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_277c7.elf.'
-        /opt/homebrew/bin/arm-none-eabi-g++ -mcpu=cortex-m0plus -mthumb  -Wl,--build-id=none -nostdlib  -v CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_277c7.elf
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_32808.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_32808.elf.'
+        /opt/homebrew/bin/arm-none-eabi-g++ -mcpu=cortex-m0plus -mthumb  -Wl,--build-id=none -nostdlib  -v CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_32808.elf
         
       exitCode: 0
   -
@@ -2957,12 +2902,12 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/Users/slcderek/5785 Lab5/build/CMakeFiles/CMakeScratch/TryCompile-0sXcVJ']
+        ignore line: [Change Dir: '/Users/slcderek/5785 Lab8/build/CMakeFiles/CMakeScratch/TryCompile-AwyfP1']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_277c7/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_277c7.dir/build.make CMakeFiles/cmTC_277c7.dir/build]
-        ignore line: [Building CXX object CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj]
-        ignore line: [/opt/homebrew/bin/arm-none-eabi-g++   -mcpu=cortex-m0plus -mthumb  -std=gnu++17   -v -o CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_32808/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_32808.dir/build.make CMakeFiles/cmTC_32808.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [/opt/homebrew/bin/arm-none-eabi-g++   -mcpu=cortex-m0plus -mthumb  -std=gnu++17   -v -o CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/opt/homebrew/bin/arm-none-eabi-g++]
         ignore line: [Target: arm-none-eabi]
@@ -2970,8 +2915,8 @@ events:
         ignore line: [Thread model: single]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 15.2.1 20251203 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_277c7.dir/']
-        ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/cc1plus -quiet -v -imultilib thumb/v6-m/nofp -iprefix /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/ -isysroot /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_277c7.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -mlibarch=armv6s-m -march=armv6s-m -std=gnu++17 -version -o /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccVDMGLd.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_32808.dir/']
+        ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/cc1plus -quiet -v -imultilib thumb/v6-m/nofp -iprefix /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/ -isysroot /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_32808.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -mlibarch=armv6s-m -march=armv6s-m -std=gnu++17 -version -o /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccGR6QEr.s]
         ignore line: [GNU C++17 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) version 15.2.1 20251203 (arm-none-eabi)]
         ignore line: [	compiled by GNU C version Apple LLVM 13.0.0 (clang-1300.0.29.30)  GMP version 6.2.1  MPFR version 3.1.6  MPC version 1.0.3  isl version isl-0.15-1-g835ea3a-GMP]
         ignore line: []
@@ -2994,14 +2939,14 @@ events:
         ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 70dd2b75a43d778853878c77fa3ca703]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_277c7.dir/']
-        ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/as -v -march=armv6s-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccVDMGLd.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_32808.dir/']
+        ignore line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/as -v -march=armv6s-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj /var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccGR6QEr.s]
         ignore line: [GNU assembler version 2.45.1 (arm-none-eabi) using BFD version (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) 2.45.1.20251203]
         ignore line: [COMPILER_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/]
         ignore line: [LIBRARY_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_277c7.elf]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_277c7.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_32808.elf]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_32808.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/opt/homebrew/bin/arm-none-eabi-g++]
         ignore line: [COLLECT_LTO_WRAPPER=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper]
@@ -3012,17 +2957,17 @@ events:
         ignore line: [gcc version 15.2.1 20251203 (Arm GNU Toolchain 15.2.Rel1 (Build arm-15.86)) ]
         ignore line: [COMPILER_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/]
         ignore line: [LIBRARY_PATH=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_277c7.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_277c7.elf.']
-        link line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2 -plugin /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so -plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper -plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccDU0lLV.res --sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -X -o cmTC_277c7.elf -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1 -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib --build-id=none CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_32808.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_32808.elf.']
+        link line: [ /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2 -plugin /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so -plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper -plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccYu5gSZ.res --sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi -X -o cmTC_32808.elf -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1 -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib -L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib --build-id=none CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj]
           arg [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/15.2.1/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccDU0lLV.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/var/folders/79/z4y72fq17h13xn4l_3rg46580000gn/T//ccYu5gSZ.res] ==> ignore
           arg [--sysroot=/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi] ==> ignore
           arg [-X] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_277c7.elf] ==> ignore
+          arg [cmTC_32808.elf] ==> ignore
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp]
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp]
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v6-m/nofp]
@@ -3031,11 +2976,11 @@ events:
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib]
           arg [-L/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib] ==> dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib]
           arg [--build-id=none] ==> ignore
-          arg [CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
         ignore line: [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld: warning: cannot find entry symbol _start]
         ignore line: [ defaulting to 00008000]
-        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_277c7.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_277c7.elf.']
-        ignore line: [/opt/homebrew/bin/arm-none-eabi-g++ -mcpu=cortex-m0plus -mthumb  -Wl --build-id=none -nostdlib  -v CMakeFiles/cmTC_277c7.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_277c7.elf]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m0plus' '-mthumb' '-nostdlib' '-v' '-o' 'cmTC_32808.elf' '-mfloat-abi=soft' '-mlibarch=armv6s-m' '-march=armv6s-m' '-dumpdir' 'cmTC_32808.elf.']
+        ignore line: [/opt/homebrew/bin/arm-none-eabi-g++ -mcpu=cortex-m0plus -mthumb  -Wl --build-id=none -nostdlib  -v CMakeFiles/cmTC_32808.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_32808.elf]
         ignore line: []
         ignore line: []
         collapse library dir [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp] ==> [/Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp]
@@ -3103,6 +3048,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -3110,8 +3056,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -3133,6 +3077,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ar-"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ar-"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ar-"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ar-"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ar-"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ar-"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ar-"
@@ -3140,8 +3085,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ar-"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ar-"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ar-"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ar-"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ar-"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ar-"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-"
@@ -3162,6 +3105,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ar-"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ar-"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ar-"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ar-"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ar-"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ar-"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ar-"
@@ -3169,8 +3113,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ar-"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ar-"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ar-"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ar-"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ar-"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ar-"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ar-"
@@ -3195,6 +3137,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -3208,8 +3151,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -3260,6 +3201,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -3267,8 +3209,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -3290,6 +3230,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ranlib-"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ranlib-"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ranlib-"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ranlib-"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ranlib-"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ranlib-"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ranlib-"
@@ -3297,8 +3238,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ranlib-"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ranlib-"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ranlib-"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ranlib-"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ranlib-"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ranlib-"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-"
@@ -3319,6 +3258,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-gcc-ranlib-"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-gcc-ranlib-"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-gcc-ranlib-"
+      - "/pkg/env/global/bin/arm-none-eabi-gcc-ranlib-"
       - "/Library/Apple/usr/bin/arm-none-eabi-gcc-ranlib-"
       - "/Applications/Wireshark.app/Contents/MacOS/arm-none-eabi-gcc-ranlib-"
       - "/Applications/VMware Fusion.app/Contents/Public/arm-none-eabi-gcc-ranlib-"
@@ -3326,8 +3266,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/arm-none-eabi-gcc-ranlib-"
       - "/usr/local/go/bin/arm-none-eabi-gcc-ranlib-"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/arm-none-eabi-gcc-ranlib-"
-      - "/Users/slcderek/.nix-profile/bin/arm-none-eabi-gcc-ranlib-"
-      - "/nix/var/nix/profiles/default/bin/arm-none-eabi-gcc-ranlib-"
       - "/Users/slcderek/.local/bin/arm-none-eabi-gcc-ranlib-"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/arm-none-eabi-gcc-ranlib-"
@@ -3352,6 +3290,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -3365,8 +3304,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -3422,19 +3359,19 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "NEVER"
     candidates:
       -
-        path: "/Users/slcderek/5785 Lab5/build/CMakeFiles/pkgRedirects/picotoolConfig.cmake"
+        path: "/Users/slcderek/5785 Lab8/build/CMakeFiles/pkgRedirects/picotoolConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/slcderek/5785 Lab5/build/CMakeFiles/pkgRedirects/picotool-config.cmake"
+        path: "/Users/slcderek/5785 Lab8/build/CMakeFiles/pkgRedirects/picotool-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/slcderek/5785 Lab5/build/CMakeFiles/pkgRedirects/lib/cps/picotool.cps"
+        path: "/Users/slcderek/5785 Lab8/build/CMakeFiles/pkgRedirects/lib/cps/picotool.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/slcderek/5785 Lab5/build/CMakeFiles/pkgRedirects/share/cps/picotool.cps"
+        path: "/Users/slcderek/5785 Lab8/build/CMakeFiles/pkgRedirects/share/cps/picotool.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3492,6 +3429,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -3505,8 +3443,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -3721,6 +3657,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -3734,8 +3671,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -3790,19 +3725,19 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "NEVER"
     candidates:
       -
-        path: "/Users/slcderek/5785 Lab5/build/CMakeFiles/pkgRedirects/pioasmConfig.cmake"
+        path: "/Users/slcderek/5785 Lab8/build/CMakeFiles/pkgRedirects/pioasmConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/slcderek/5785 Lab5/build/CMakeFiles/pkgRedirects/pioasm-config.cmake"
+        path: "/Users/slcderek/5785 Lab8/build/CMakeFiles/pkgRedirects/pioasm-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/slcderek/5785 Lab5/build/CMakeFiles/pkgRedirects/lib/cps/pioasm.cps"
+        path: "/Users/slcderek/5785 Lab8/build/CMakeFiles/pkgRedirects/lib/cps/pioasm.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/slcderek/5785 Lab5/build/CMakeFiles/pkgRedirects/share/cps/pioasm.cps"
+        path: "/Users/slcderek/5785 Lab8/build/CMakeFiles/pkgRedirects/share/cps/pioasm.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3966,6 +3901,22 @@ events:
         mode: "cps"
         reason: "no_exist"
       -
+        path: "/pkg/env/global/pioasmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/pkg/env/global/pioasm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/pkg/env/global/lib/cps/pioasm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/pkg/env/global/share/cps/pioasm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
         path: "/Library/Apple/usr/pioasmConfig.cmake"
         mode: "config"
         reason: "no_exist"
@@ -3995,22 +3946,6 @@ events:
         reason: "no_exist"
       -
         path: "/Applications/Wireshark.app/Contents/MacOS/share/cps/pioasm.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/pioasmConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/pioasm-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/lib/cps/pioasm.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Applications/VMware Fusion.app/Contents/Public/share/cps/pioasm.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4075,22 +4010,6 @@ events:
         reason: "no_exist"
       -
         path: "/Library/Frameworks/Mono.framework/Versions/Current/Commands/share/cps/pioasm.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/nix/var/nix/profiles/default/pioasmConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/nix/var/nix/profiles/default/pioasm-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/nix/var/nix/profiles/default/lib/cps/pioasm.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/nix/var/nix/profiles/default/share/cps/pioasm.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4177,6 +4096,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -4190,8 +4110,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -4239,6 +4157,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -4246,8 +4165,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -4273,6 +4190,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/doxygen"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/doxygen"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/doxygen"
+      - "/pkg/env/global/bin/doxygen"
       - "/Library/Apple/usr/bin/doxygen"
       - "/Applications/Wireshark.app/Contents/MacOS/doxygen"
       - "/Applications/VMware Fusion.app/Contents/Public/doxygen"
@@ -4280,8 +4198,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/doxygen"
       - "/usr/local/go/bin/doxygen"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/doxygen"
-      - "/Users/slcderek/.nix-profile/bin/doxygen"
-      - "/nix/var/nix/profiles/default/bin/doxygen"
       - "/Users/slcderek/.local/bin/doxygen"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/doxygen"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/doxygen"
@@ -4310,6 +4226,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -4323,8 +4240,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -4372,6 +4287,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -4379,8 +4295,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -4410,6 +4324,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dot"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dot"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dot"
+      - "/pkg/env/global/bin/dot"
       - "/Library/Apple/usr/bin/dot"
       - "/Applications/Wireshark.app/Contents/MacOS/dot"
       - "/Applications/VMware Fusion.app/Contents/Public/dot"
@@ -4417,8 +4332,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/dot"
       - "/usr/local/go/bin/dot"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/dot"
-      - "/Users/slcderek/.nix-profile/bin/dot"
-      - "/nix/var/nix/profiles/default/bin/dot"
       - "/Users/slcderek/.local/bin/dot"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/dot"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/dot"
@@ -4451,6 +4364,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -4464,8 +4378,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -4480,7 +4392,7 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "src/CMakeLists.txt:67 (find_program)"
+      - "src/CMakeLists.txt:30 (find_program)"
     mode: "program"
     variable: "OPENOCD"
     description: "Path to a program."
@@ -4511,6 +4423,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -4518,8 +4431,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -4546,6 +4457,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -4559,8 +4471,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -4575,7 +4485,7 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "src/CMakeLists.txt:68 (find_program)"
+      - "src/CMakeLists.txt:31 (find_program)"
     mode: "program"
     variable: "PICOTOOL"
     description: "Path to a program."
@@ -4606,6 +4516,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -4613,8 +4524,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -4641,6 +4550,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -4654,8 +4564,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -4702,6 +4610,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -4709,8 +4618,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -4737,6 +4644,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -4750,8 +4658,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -4803,6 +4709,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -4810,8 +4717,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -4833,6 +4738,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/purify"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/purify"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/purify"
+      - "/pkg/env/global/bin/purify"
       - "/Library/Apple/usr/bin/purify"
       - "/Applications/Wireshark.app/Contents/MacOS/purify"
       - "/Applications/VMware Fusion.app/Contents/Public/purify"
@@ -4840,8 +4746,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/purify"
       - "/usr/local/go/bin/purify"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/purify"
-      - "/Users/slcderek/.nix-profile/bin/purify"
-      - "/nix/var/nix/profiles/default/bin/purify"
       - "/Users/slcderek/.local/bin/purify"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/purify"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/purify"
@@ -4862,6 +4766,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/valgrind"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/valgrind"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/valgrind"
+      - "/pkg/env/global/bin/valgrind"
       - "/Library/Apple/usr/bin/valgrind"
       - "/Applications/Wireshark.app/Contents/MacOS/valgrind"
       - "/Applications/VMware Fusion.app/Contents/Public/valgrind"
@@ -4869,8 +4774,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/valgrind"
       - "/usr/local/go/bin/valgrind"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/valgrind"
-      - "/Users/slcderek/.nix-profile/bin/valgrind"
-      - "/nix/var/nix/profiles/default/bin/valgrind"
       - "/Users/slcderek/.local/bin/valgrind"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/valgrind"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/valgrind"
@@ -4891,6 +4794,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/boundscheck"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/boundscheck"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/boundscheck"
+      - "/pkg/env/global/bin/boundscheck"
       - "/Library/Apple/usr/bin/boundscheck"
       - "/Applications/Wireshark.app/Contents/MacOS/boundscheck"
       - "/Applications/VMware Fusion.app/Contents/Public/boundscheck"
@@ -4898,8 +4802,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/boundscheck"
       - "/usr/local/go/bin/boundscheck"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/boundscheck"
-      - "/Users/slcderek/.nix-profile/bin/boundscheck"
-      - "/nix/var/nix/profiles/default/bin/boundscheck"
       - "/Users/slcderek/.local/bin/boundscheck"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/boundscheck"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/boundscheck"
@@ -4920,6 +4822,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/drmemory"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/drmemory"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/drmemory"
+      - "/pkg/env/global/bin/drmemory"
       - "/Library/Apple/usr/bin/drmemory"
       - "/Applications/Wireshark.app/Contents/MacOS/drmemory"
       - "/Applications/VMware Fusion.app/Contents/Public/drmemory"
@@ -4927,8 +4830,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/drmemory"
       - "/usr/local/go/bin/drmemory"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/drmemory"
-      - "/Users/slcderek/.nix-profile/bin/drmemory"
-      - "/nix/var/nix/profiles/default/bin/drmemory"
       - "/Users/slcderek/.local/bin/drmemory"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/drmemory"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/drmemory"
@@ -4949,6 +4850,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/cuda-memcheck"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/cuda-memcheck"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/cuda-memcheck"
+      - "/pkg/env/global/bin/cuda-memcheck"
       - "/Library/Apple/usr/bin/cuda-memcheck"
       - "/Applications/Wireshark.app/Contents/MacOS/cuda-memcheck"
       - "/Applications/VMware Fusion.app/Contents/Public/cuda-memcheck"
@@ -4956,8 +4858,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/cuda-memcheck"
       - "/usr/local/go/bin/cuda-memcheck"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/cuda-memcheck"
-      - "/Users/slcderek/.nix-profile/bin/cuda-memcheck"
-      - "/nix/var/nix/profiles/default/bin/cuda-memcheck"
       - "/Users/slcderek/.local/bin/cuda-memcheck"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/cuda-memcheck"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/cuda-memcheck"
@@ -4978,6 +4878,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/compute-sanitizer"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/compute-sanitizer"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/compute-sanitizer"
+      - "/pkg/env/global/bin/compute-sanitizer"
       - "/Library/Apple/usr/bin/compute-sanitizer"
       - "/Applications/Wireshark.app/Contents/MacOS/compute-sanitizer"
       - "/Applications/VMware Fusion.app/Contents/Public/compute-sanitizer"
@@ -4985,8 +4886,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/compute-sanitizer"
       - "/usr/local/go/bin/compute-sanitizer"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/compute-sanitizer"
-      - "/Users/slcderek/.nix-profile/bin/compute-sanitizer"
-      - "/nix/var/nix/profiles/default/bin/compute-sanitizer"
       - "/Users/slcderek/.local/bin/compute-sanitizer"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/compute-sanitizer"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/compute-sanitizer"
@@ -5011,6 +4910,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -5024,8 +4924,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -5072,6 +4970,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -5079,8 +4978,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -5115,6 +5012,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -5128,8 +5026,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"
@@ -5177,6 +5073,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/Wireshark.app/Contents/MacOS/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
@@ -5184,8 +5081,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/"
       - "/usr/local/go/bin/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
-      - "/Users/slcderek/.nix-profile/bin/"
-      - "/nix/var/nix/profiles/default/bin/"
       - "/Users/slcderek/.local/bin/"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/"
@@ -5208,6 +5103,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/renode"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/renode"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/renode"
+      - "/pkg/env/global/bin/renode"
       - "/Library/Apple/usr/bin/renode"
       - "/Applications/Wireshark.app/Contents/MacOS/renode"
       - "/Applications/VMware Fusion.app/Contents/Public/renode"
@@ -5215,8 +5111,6 @@ events:
       - "/Users/slcderek/.dotnet/tools/renode"
       - "/usr/local/go/bin/renode"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/renode"
-      - "/Users/slcderek/.nix-profile/bin/renode"
-      - "/nix/var/nix/profiles/default/bin/renode"
       - "/Users/slcderek/.local/bin/renode"
       - "/Users/slcderek/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/renode"
       - "/Users/slcderek/.vscode/extensions/vscjava.vscode-java-debug-0.60.0/bundled/scripts/noConfigScripts/renode"
@@ -5241,6 +5135,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
         - "/Library/Apple/usr/bin"
         - "/Applications/Wireshark.app/Contents/MacOS"
         - "/Applications/VMware Fusion.app/Contents/Public"
@@ -5254,8 +5149,6 @@ events:
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/slcderek/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/Users/slcderek/.opam/4.14.1/bin"
-        - "/Users/slcderek/.nix-profile/bin"
-        - "/nix/var/nix/profiles/default/bin"
         - "/opt/homebrew/sbin"
         - "/Users/slcderek/.dotnet/tools"
         - "/Users/slcderek/.local/bin"

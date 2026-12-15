@@ -1,4 +1,4 @@
-// Padded and checksummed version of: /Users/slcderek/5785 Lab5/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
+// Padded and checksummed version of: /Users/slcderek/5785 Lab8/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
 
 .cpu cortex-m0plus
 .thumb

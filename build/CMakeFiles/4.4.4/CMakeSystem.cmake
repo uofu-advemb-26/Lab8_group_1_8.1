@@ -1,6 +1,6 @@
-set(CMAKE_HOST_SYSTEM "Darwin-23.2.0")
+set(CMAKE_HOST_SYSTEM "Darwin-27.2.0")
 set(CMAKE_HOST_SYSTEM_NAME "Darwin")
-set(CMAKE_HOST_SYSTEM_VERSION "23.2.0")
+set(CMAKE_HOST_SYSTEM_VERSION "27.2.0")
 set(CMAKE_HOST_SYSTEM_PROCESSOR "arm64")
 
 include("/Users/slcderek/pico/pico-sdk/cmake/preload/toolchains/pico_arm_cortex_m0plus_gcc.cmake")

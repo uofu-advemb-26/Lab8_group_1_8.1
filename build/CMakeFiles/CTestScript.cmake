@@ -5,8 +5,8 @@
 cmake_minimum_required(VERSION 4.4.4)
 
 # CTest Start Step
-set(CTEST_SOURCE_DIRECTORY "/Users/slcderek/5785 Lab5")
-set(CTEST_BINARY_DIRECTORY "/Users/slcderek/5785 Lab5/build")
+set(CTEST_SOURCE_DIRECTORY "/Users/slcderek/5785 Lab8")
+set(CTEST_BINARY_DIRECTORY "/Users/slcderek/5785 Lab8/build")
 
 # CTest Update Step
 set(CTEST_UPDATE_COMMAND "/opt/homebrew/bin/git")
@@ -62,7 +62,7 @@ set(CTEST_MEMORYCHECK_SANITIZER_OPTIONS "")
 set(CTEST_MEMORYCHECK_SUPPRESSIONS_FILE "")
 
 # CTest Submit Step
-set(CTEST_SITE "dereks-air-4.uconnect.utah.edu")
+set(CTEST_SITE "Dereks-MacBook-Air-4.local")
 set(CTEST_BUILD_NAME "PICO-make")
 set(CTEST_SUBMIT_URL "http://")
 set(CTEST_SUBMIT_INACTIVITY_TIMEOUT "")

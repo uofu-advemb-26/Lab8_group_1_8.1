@@ -57,10 +57,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab5"
+CMAKE_SOURCE_DIR = "/Users/slcderek/5785 Lab8"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab5/build"
+CMAKE_BINARY_DIR = "/Users/slcderek/5785 Lab8/build"
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -97,9 +97,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/slcderek/5785 Lab5/build/CMakeFiles" "/Users/slcderek/5785 Lab5/build//CMakeFiles/progress.marks"
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/slcderek/5785 Lab8/build/CMakeFiles" "/Users/slcderek/5785 Lab8/build//CMakeFiles/progress.marks"
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/slcderek/5785 Lab5/build/CMakeFiles" 0
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/slcderek/5785 Lab8/build/CMakeFiles" 0
 .PHONY : all
 
 # The main clean target
@@ -543,19 +543,6 @@ bs2_default_padded_checksummed_asm/fast:
 .PHONY : bs2_default_padded_checksummed_asm/fast
 
 #=============================================================================
-# Target rules for targets named pioasmBuild
-
-# Build rule for target.
-pioasmBuild: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pioasmBuild
-.PHONY : pioasmBuild
-
-# fast build rule for target.
-pioasmBuild/fast:
-	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/pioasmBuild.dir/build.make pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/pioasmBuild.dir/build
-.PHONY : pioasmBuild/fast
-
-#=============================================================================
 # Target rules for targets named cyw43_driver_picow_cyw43_bus_pio_spi_pio_h
 
 # Build rule for target.
@@ -569,121 +556,69 @@ cyw43_driver_picow_cyw43_bus_pio_spi_pio_h/fast:
 .PHONY : cyw43_driver_picow_cyw43_bus_pio_spi_pio_h/fast
 
 #=============================================================================
-# Target rules for targets named task_delay
+# Target rules for targets named can2040
 
 # Build rule for target.
-task_delay: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 task_delay
-.PHONY : task_delay
+can2040: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 can2040
+.PHONY : can2040
 
 # fast build rule for target.
-task_delay/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/task_delay.dir/build.make src/CMakeFiles/task_delay.dir/build
-.PHONY : task_delay/fast
+can2040/fast:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/can2040.dir/build.make src/CMakeFiles/can2040.dir/build
+.PHONY : can2040/fast
 
 #=============================================================================
-# Target rules for targets named flash_delay
+# Target rules for targets named can_rx
 
 # Build rule for target.
-flash_delay: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 flash_delay
-.PHONY : flash_delay
+can_rx: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 can_rx
+.PHONY : can_rx
 
 # fast build rule for target.
-flash_delay/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/flash_delay.dir/build.make src/CMakeFiles/flash_delay.dir/build
-.PHONY : flash_delay/fast
+can_rx/fast:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_rx.dir/build.make src/CMakeFiles/can_rx.dir/build
+.PHONY : can_rx/fast
 
 #=============================================================================
-# Target rules for targets named timer
+# Target rules for targets named can_tx
 
 # Build rule for target.
-timer: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 timer
-.PHONY : timer
+can_tx: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 can_tx
+.PHONY : can_tx
 
 # fast build rule for target.
-timer/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/timer.dir/build.make src/CMakeFiles/timer.dir/build
-.PHONY : timer/fast
+can_tx/fast:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/can_tx.dir/build.make src/CMakeFiles/can_tx.dir/build
+.PHONY : can_tx/fast
 
 #=============================================================================
-# Target rules for targets named flash_timer
+# Target rules for targets named flash_rx
 
 # Build rule for target.
-flash_timer: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 flash_timer
-.PHONY : flash_timer
+flash_rx: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 flash_rx
+.PHONY : flash_rx
 
 # fast build rule for target.
-flash_timer/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/flash_timer.dir/build.make src/CMakeFiles/flash_timer.dir/build
-.PHONY : flash_timer/fast
+flash_rx/fast:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/flash_rx.dir/build.make src/CMakeFiles/flash_rx.dir/build
+.PHONY : flash_rx/fast
 
 #=============================================================================
-# Target rules for targets named sleep
+# Target rules for targets named flash_tx
 
 # Build rule for target.
-sleep: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 sleep
-.PHONY : sleep
+flash_tx: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 flash_tx
+.PHONY : flash_tx
 
 # fast build rule for target.
-sleep/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/sleep.dir/build.make src/CMakeFiles/sleep.dir/build
-.PHONY : sleep/fast
-
-#=============================================================================
-# Target rules for targets named flash_sleep
-
-# Build rule for target.
-flash_sleep: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 flash_sleep
-.PHONY : flash_sleep
-
-# fast build rule for target.
-flash_sleep/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/flash_sleep.dir/build.make src/CMakeFiles/flash_sleep.dir/build
-.PHONY : flash_sleep/fast
-
-#=============================================================================
-# Target rules for targets named hello_freertos
-
-# Build rule for target.
-hello_freertos: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 hello_freertos
-.PHONY : hello_freertos
-
-# fast build rule for target.
-hello_freertos/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/hello_freertos.dir/build.make src/CMakeFiles/hello_freertos.dir/build
-.PHONY : hello_freertos/fast
-
-#=============================================================================
-# Target rules for targets named flash
-
-# Build rule for target.
-flash: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 flash
-.PHONY : flash
-
-# fast build rule for target.
-flash/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/flash.dir/build.make src/CMakeFiles/flash.dir/build
-.PHONY : flash/fast
-
-#=============================================================================
-# Target rules for targets named openocd_flash
-
-# Build rule for target.
-openocd_flash: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 openocd_flash
-.PHONY : openocd_flash
-
-# fast build rule for target.
-openocd_flash/fast:
-	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/openocd_flash.dir/build.make src/CMakeFiles/openocd_flash.dir/build
-.PHONY : openocd_flash/fast
+flash_tx/fast:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/flash_tx.dir/build.make src/CMakeFiles/flash_tx.dir/build
+.PHONY : flash_tx/fast
 
 #=============================================================================
 # Target rules for targets named mytest
@@ -788,20 +723,15 @@ help:
 	@echo "... bs2_default_bin"
 	@echo "... bs2_default_padded_checksummed_asm"
 	@echo "... cyw43_driver_picow_cyw43_bus_pio_spi_pio_h"
-	@echo "... flash"
-	@echo "... flash_delay"
-	@echo "... flash_sleep"
+	@echo "... flash_rx"
 	@echo "... flash_test"
-	@echo "... flash_timer"
-	@echo "... openocd_flash"
+	@echo "... flash_tx"
 	@echo "... openocd_test"
-	@echo "... pioasmBuild"
 	@echo "... bs2_default"
-	@echo "... hello_freertos"
+	@echo "... can2040"
+	@echo "... can_rx"
+	@echo "... can_tx"
 	@echo "... mytest"
-	@echo "... sleep"
-	@echo "... task_delay"
-	@echo "... timer"
 	@echo "... unity"
 	@echo "... lib/unity/src/unity.obj"
 	@echo "... lib/unity/src/unity.i"

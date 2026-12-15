@@ -1,38 +1,36 @@
-# This is the main binary. List your C files here.
-add_executable(hello_freertos
-    hello_freertos.c
-    )
+set(CAN_PATH ${CMAKE_SOURCE_DIR}/lib/can2040)
+include(${CAN_PATH}/can2040.cmake)
 
-pico_set_program_name(hello_freertos "test")
-pico_set_program_version(hello_freertos "0.1")
+# Two binaries: can_rx (receiver, can.c) and can_tx (sender, tx.c)
+add_executable(can_rx can.c)
+add_executable(can_tx can.c)
+target_compile_definitions(can_tx PRIVATE BABBLER)
 
-# Modify the below lines to enable/disable output over UART/USB.
-# These are mutually exclusive, only set one.
-pico_enable_stdio_uart(hello_freertos 1)
-pico_enable_stdio_usb(hello_freertos 0)
+foreach(t can_rx can_tx)
+  target_link_libraries(${t} PRIVATE
+    pico_stdlib
+    pico_multicore
+    pico_async_context_freertos
+    FreeRTOS-Kernel-Heap4
+    can2040
+  )
 
-# Add the libraries to the build
-target_link_libraries(hello_freertos PRIVATE
-  pico_stdlib
-  pico_multicore
-  pico_async_context_freertos
-  FreeRTOS-Kernel-Heap4
-)
+  # Modify to enable/disable output over UART/USB (mutually exclusive).
+  pico_enable_stdio_uart(${t} 0)
+  pico_enable_stdio_usb(${t} 1)
 
-# The CYW43 is the Wifi/Bluetooth module. If the board is set to pico_w, this
-# variable will be set and the wireless libraries added.
-if(PICO_CYW43_SUPPORTED)
-    # For led support on pico_w
-    target_link_libraries(hello_freertos PRIVATE
-        pico_cyw43_arch_none
-    )
-endif()
+  # The CYW43 is the Wifi/Bluetooth module (pico_w), needed for LED support.
+  if(PICO_CYW43_SUPPORTED)
+    target_link_libraries(${t} PRIVATE pico_cyw43_arch_none)
+  endif()
 
-# Another pico macro which generates the uf2 file in addition to the elf
-pico_add_extra_outputs(hello_freertos)
+  # Generates the .uf2 in addition to the .elf
+  pico_add_extra_outputs(${t})
+endforeach()
 
 find_program(OPENOCD openocd)
 find_program(PICOTOOL picotool)
 
-add_custom_target(flash ${PICOTOOL} load -f $<TARGET_FILE:hello_freertos> DEPENDS hello_freertos)
-add_custom_target(openocd_flash ${OPENOCD} -s ${OPENOCD_PATH} -f interface/cmsis-dap.cfg -f target/rp2040.cfg -c 'adapter speed 5000' -c program "$<TARGET_FILE:hello_freertos>" verify reset exit' DEPENDS hello_freertos)
+# make flash_rx / flash_tx
+add_custom_target(flash_rx ${PICOTOOL} load -f $<TARGET_FILE:can_rx> DEPENDS can_rx)
+add_custom_target(flash_tx ${PICOTOOL} load -f $<TARGET_FILE:can_tx> DEPENDS can_tx)

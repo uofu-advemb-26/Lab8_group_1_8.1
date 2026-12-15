@@ -4,7 +4,7 @@
 # compile C with /opt/homebrew/bin/arm-none-eabi-gcc
 C_DEFINES = -DPICO_ENTER_USB_BOOT_ON_EXIT=1 -DconfigNUMBER_OF_CORES=1
 
-C_INCLUDES = -I"/Users/slcderek/5785 Lab5/lib/unity/src" -I"/Users/slcderek/5785 Lab5/include"
+C_INCLUDES = -I"/Users/slcderek/5785 Lab8/lib/unity/src" -I"/Users/slcderek/5785 Lab8/include"
 
 C_FLAGS = -mcpu=cortex-m0plus -mthumb -g -O3 -DNDEBUG -std=gnu11
 
